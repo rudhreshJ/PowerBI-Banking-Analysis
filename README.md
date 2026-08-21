@@ -1,2 +1,2 @@
-# PowerBI-Weather-Forecasting
-Interactive weather forecasting analysis dashboard created using Power BI.
+# PowerBI-Banking-Analysis
+Interactive banking analysis dashboard developed using Power BI.
